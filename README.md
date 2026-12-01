@@ -53,7 +53,7 @@ Une fois votre solution poussée dans votre dossier, ajoutez un lien relatif ver
 
 | Jour | Alice | Bob | Charlie | Notes |
 | :---: | :---: | :---: | :---: | :---: |
-| **Jour 01** | [★★ day01.ml](alice/bin/day01.ml) | [★★ day01.py](bob/day01.py) | [★ day01.rs](charlie/src/bin/day01.rs) | [Fiche](notes/day01.md) |
+| **Jour 01** | [★★ day01.ml](alice/bin/day01.ml) | [★★ day01.py](bob/day01.py) | [★ day01.rs](charlie/src/bin/day01.rs) | [Fiche](notes/day01.pdf) |
 | **Jour 02** | - | - | - | - |
 | **Jour 03** | - | - | - | - |
 
