@@ -2,10 +2,6 @@
   <img src="assets/banner.svg" alt="Advent of Code 2026" width="100%" />
 
   <br/>
-
-  ![Année](https://img.shields.io/badge/Advent_of_Code-2026-b82535?style=for-the-badge)
-  ![Langages](https://img.shields.io/badge/Langages-OCaml_%7C_Python_%7C_Rust-165b33?style=for-the-badge)
-  ![Objectif](https://img.shields.io/badge/Objectif-50_%E2%98%85-c99a2e?style=for-the-badge)
 </div>
 
 ---
@@ -43,9 +39,9 @@ Une fois votre solution poussée dans votre dossier, ajoutez un lien relatif ver
 
 | Participant | Dossier | Langage |
 | :--- | :--- | :--- |
-| **Alice** | [`antoine/`](antoine/) | ![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white) |
-| **Bob** | [`bob/`](bob/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Charlie** | [`charlie/`](charlie/) | ![Rust](https://img.shields.io/badge/Rust-1b1f23?style=flat-square&logo=rust&logoColor=white) |
+| **Alice** | [`antoine/`](antoine/) | <img src="https://cdn.simpleicons.org/ocaml/EC6813" height="16" align="absmiddle" /> OCaml |
+| **Bob** | [`bob/`](bob/) | <img src="https://cdn.simpleicons.org/python/3776AB" height="16" align="absmiddle" /> Python |
+| **Charlie** | [`charlie/`](charlie/) | [`charlie/`](charlie/) | <img src="https://cdn.simpleicons.org/rust/DEA584" height="16" align="absmiddle" /> Rust |
 
 ---
 
