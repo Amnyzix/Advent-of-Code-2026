@@ -41,7 +41,7 @@ Une fois votre solution poussée dans votre dossier, ajoutez un lien relatif ver
 | :--- | :--- | :--- |
 | **Alice** | [`antoine/`](antoine/) | <img src="https://cdn.simpleicons.org/ocaml/EC6813" height="16" align="absmiddle" /> OCaml |
 | **Bob** | [`bob/`](bob/) | <img src="https://cdn.simpleicons.org/python/3776AB" height="16" align="absmiddle" /> Python |
-| **Charlie** | [`charlie/`](charlie/) | [`charlie/`](charlie/) | <img src="https://cdn.simpleicons.org/rust/DEA584" height="16" align="absmiddle" /> Rust |
+| **Charlie** | [`charlie/`](charlie/) | <img src="https://cdn.simpleicons.org/rust/DEA584" height="16" align="absmiddle" /> Rust |
 
 ---
 
