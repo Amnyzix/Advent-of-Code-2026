@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f1a" />
+      <stop offset="50%" stop-color="#14382d" />
+      <stop offset="100%" stop-color="#0d2620" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c99a2e" />
+      <stop offset="50%" stop-color="#f5d77f" />
+      <stop offset="100%" stop-color="#c99a2e" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="900" height="180" rx="14" fill="url(#bg)" />
+  <rect x="8" y="8" width="884" height="164" rx="10" fill="none" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.5" />
+
+  
+  <rect x="330" y="24" width="240" height="22" rx="11" fill="#b82535" />
+  <text x="450" y="39" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">EDITION MULTI-LANGAGES</text>
+
+  
+  <polygon points="85,55 55,105 115,105" fill="#1e5c45" />
+  <polygon points="85,82 48,138 122,138" fill="#184d39" />
+  <rect x="79" y="138" width="12" height="16" rx="2" fill="#5c3a21" />
+  <circle cx="85" cy="50" r="4" fill="#f5d77f" />
+  <circle cx="75" cy="94" r="3" fill="#d93848" />
+  <circle cx="98" cy="122" r="3" fill="#f5d77f" />
+
+  <polygon points="155,88 134,124 176,124" fill="#174a37" opacity="0.85" />
+  <polygon points="155,108 130,146 180,146" fill="#123d2d" opacity="0.85" />
+  <rect x="151" y="146" width="8" height="10" rx="1" fill="#5c3a21" opacity="0.85" />
+
+  
+  <polygon points="815,55 785,105 845,105" fill="#1e5c45" />
+  <polygon points="815,82 778,138 852,138" fill="#184d39" />
+  <rect x="809" y="138" width="12" height="16" rx="2" fill="#5c3a21" />
+  <circle cx="815" cy="50" r="4" fill="#f5d77f" />
+  <circle cx="826" cy="96" r="3" fill="#d93848" />
+  <circle cx="801" cy="124" r="3" fill="#f5d77f" />
+
+  <polygon points="745,88 724,124 766,124" fill="#174a37" opacity="0.85" />
+  <polygon points="745,108 720,146 770,146" fill="#123d2d" opacity="0.85" />
+  <rect x="741" y="146" width="8" height="10" rx="1" fill="#5c3a21" opacity="0.85" />
+
+  
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="42" cy="40" r="2" />
+    <circle cx="135" cy="48" r="1.5" />
+    <circle cx="208" cy="36" r="2.2" />
+    <circle cx="230" cy="135" r="1.5" />
+    <circle cx="670" cy="38" r="2.2" />
+    <circle cx="695" cy="132" r="1.5" />
+    <circle cx="765" cy="46" r="1.5" />
+    <circle cx="858" cy="42" r="2" />
+  </g>
+  <g fill="#f5d77f" opacity="0.8">
+    <circle cx="185" cy="68" r="1.8" />
+    <circle cx="715" cy="66" r="1.8" />
+  </g>
+
+  
+  <text x="450" y="96" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="40" font-weight="800" letter-spacing="2">ADVENT OF CODE <tspan fill="url(#gold)">2026</tspan></text>
+  <line x1="310" y1="114" x2="590" y2="114" stroke="url(#gold)" stroke-opacity="0.6" stroke-width="1.2" />
+  <text x="450" y="140" text-anchor="middle" fill="#c7dcd3" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14.5" letter-spacing="0.6">Solutions partagées, comparaisons d'algorithmes &amp; notes de complexité</text>
+</svg>
