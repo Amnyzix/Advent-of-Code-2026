@@ -1,0 +1,19 @@
+# Entrées AoC (si dépôt public)
+**/inputs/
+
+# OCaml
+_build/
+*.cmi
+*.cmo
+*.cmx
+*.o
+
+# Python
+__pycache__/
+.venv/
+
+# Rust / C / C++ / Node
+target/
+node_modules/
+*.exe
+*.out
