@@ -11,7 +11,7 @@ for i in input:
     else:
         d[i] = 1
 
-#-------que Min
+#-------que Max
 # res_value = []
 # while len(res_value)<3:
 #     max = 0
