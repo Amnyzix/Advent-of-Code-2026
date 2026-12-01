@@ -41,19 +41,19 @@ Une fois votre solution poussée dans votre dossier, ajoutez un lien relatif ver
 
 ## Participants
 
-| Participant | Dossier | Langage | Commande d'exécution (ex. Jour 1) |
-| :--- | :--- | :--- | :--- |
-| **Alice** | [`alice/`](alice/) | ![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white) | `cd alice && dune exec bin/day01.exe` |
-| **Bob** | [`bob/`](bob/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | `python3 bob/day01.py` |
-| **Charlie** | [`charlie/`](charlie/) | ![Rust](https://img.shields.io/badge/Rust-1b1f23?style=flat-square&logo=rust&logoColor=white) | `cd charlie && cargo run --bin day01` |
+| Participant | Dossier | Langage |
+| :--- | :--- | :--- |
+| **Alice** | [`antoine/`](antoine/) | ![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white) |
+| **Bob** | [`bob/`](bob/) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Charlie** | [`charlie/`](charlie/) | ![Rust](https://img.shields.io/badge/Rust-1b1f23?style=flat-square&logo=rust&logoColor=white) |
 
 ---
 
 ## Calendrier des solutions
 
-| Jour | Alice | Bob | Charlie | Notes |
+| Jour | Antoine | Bob | Charlie | Notes |
 | :---: | :---: | :---: | :---: | :---: |
-| **Jour 01** | [★★ day01.ml](alice/bin/day01.ml) | [★★ day01.py](bob/day01.py) | [★ day01.rs](charlie/src/bin/day01.rs) | [Fiche](notes/day01.pdf) |
+| **Jour 01** | [★★ day01.ml](antoine/bin/day01.ml) | [★★ day01.py](bob/day01.py) | [★ day01.rs](charlie/src/bin/day01.rs) | [Fiche](notes/day01.pdf) |
 | **Jour 02** | - | - | - | - |
 | **Jour 03** | - | - | - | - |
 
