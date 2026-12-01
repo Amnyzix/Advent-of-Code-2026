@@ -39,10 +39,9 @@ Une fois votre solution poussée dans votre dossier, ajoutez un lien relatif ver
 
 | Participant | Dossier | Langage |
 | :--- | :--- | :--- |
-| **Alice** | [`antoine/`](antoine/) | <img src="https://cdn.simpleicons.org/ocaml/EC6813" height="16" align="absmiddle" /> OCaml |
-| **Bob** | [`bob/`](bob/) | <img src="https://cdn.simpleicons.org/python/3776AB" height="16" align="absmiddle" /> Python |
-| **Charlie** | [`charlie/`](charlie/) | <img src="https://cdn.simpleicons.org/rust/DEA584" height="16" align="absmiddle" /> Rust |
-
+| **Alice** | [`antoine/`](antoine/) | <img src="https://cdn.simpleicons.org/ocaml/EC6813" width="16" height="16" align="absmiddle" />&nbsp;OCaml |
+| **Bob** | [`bob/`](bob/) | <img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" align="absmiddle" />&nbsp;Python |
+| **Charlie** | [`charlie/`](charlie/) | <img src="https://cdn.simpleicons.org/rust/DEA584" width="16" height="16" align="absmiddle" />&nbsp;Rust |
 ---
 
 ## Calendrier des solutions
