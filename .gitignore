@@ -1,5 +1,6 @@
 # Entrées AoC (si dépôt public)
 **/inputs/
+.txt
 
 # OCaml
 _build/
