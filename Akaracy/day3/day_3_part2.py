@@ -28,7 +28,6 @@ def count_square(list_point):
 
     while len(list_point_for_calc)>0:
 
-        list_point_checked = []
         current_point = list_point_for_calc.pop(0)
         x,y = current_point
         for point in list_point_for_calc:
