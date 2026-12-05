@@ -6,7 +6,7 @@ let main () =
   let squares = compute_squares arr in
   Format.printf "%d\n" squares;
 
-  let list = arr_from_file "inputs/test.txt" in
+  let list = arr_from_file "inputs/day03.txt" in
   let squares2 = compute_squares_rotated list in
 
   Format.printf "%d\n" squares2
