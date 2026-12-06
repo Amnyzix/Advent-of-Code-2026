@@ -95,10 +95,30 @@ let findMid arr =
       if IntSet.is_empty intersection then failwith "Unexpected"
       else IntSet.min_elt intersection
 
+(* Down below is Claude's implementation of my shaky triangulation id
+   that actually appears not to work exactly (multiple triangulated possible results)*)
+let part2_distances arr target =
+  let d1 = computeManhattanDistance 1 arr
+  and d2 = computeManhattanDistance 2 arr
+  and d3 = computeManhattanDistance 3 arr in
+  let r1 = d1.(target - 1) and r2 = d2.(target - 1) and r3 = d3.(target - 1) in
+  let (x1, y1) = (47, 30) and (x2, y2) = (29, 59) and (x3, y3) = (56, 35) in
+  let dist (x, y) (a, b) = abs (x - a) + abs (y - b) in
+  let candidates =
+    List.concat_map (fun dx ->
+        let rest = r1 - abs dx in
+        let ys = if rest = 0 then [y1] else [y1 + rest; y1 - rest] in
+        List.map (fun y -> (x1 + dx, y)) ys)
+      (List.init (2 * r1 + 1) (fun i -> i - r1))
+  in
+  List.filter (fun p -> dist p (x2, y2) = r2 && dist p (x3, y3) = r3) candidates
+
 let () = 
   let arr = readDataToArray "data.txt" in
   let arrNotOriented = toNotOriented arr in
   let res = findMid arrNotOriented in
   print_int res;
   print_newline ();
+  List.iter (fun (x, y) -> Printf.printf "%d,%d\n" x y)
+  (part2_distances arr 2026)
 
