@@ -29,7 +29,7 @@ def compare_greater_distance(chaine, caractere):
     for pos in position:
         for i, c in enumerate(chaine): 
             if i!=pos:
-                distance = abs(pos + i)
+                distance = pos + i
                 distances.append((c, distance))
     distances.sort(key=lambda x: x[1], reverse=True)
     return distances
@@ -50,7 +50,6 @@ def rearrange(chaine, liste):
                 newListe += car*compteur
                 liste = liste.replace(car, "")
                 caracteres = compare_greater_distance(tempChaine, car)
-                break
     return newListe
 
 def test():
